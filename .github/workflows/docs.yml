@@ -21,7 +21,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install "mkdocs>=1.6,<2"
       - run: mkdocs build --strict --site-dir _site
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with: { path: _site }
 
   # Runs only on main (not on pull requests). One-time owner setup: repository Settings, Pages,
